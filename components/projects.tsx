@@ -73,6 +73,15 @@ const greenonProjects = [
     accent: "from-orange-400 to-amber-500",
   },
   {
+    title: "HomeLAN",
+    role: "Founder",
+    description: "Your home internet, wherever you go. One tap connects a phone or laptop back through your own home connection over WireGuard, even behind CGNAT, with a relay, an OpenWrt router agent, and an app that sets the router up for you.",
+    technologies: ["Flutter", "WireGuard", "OpenWrt", "Node.js", "Next.js"],
+    status: "coming-soon",
+    link: "https://homelan.greenon.online/",
+    accent: "from-emerald-400 to-green-600",
+  },
+  {
     title: "Vanish",
     role: "Founder",
     description: "A file-deletion experience that turns cleanup into a physical, satisfying moment through expressive Rive animations, sound, and haptics.",
