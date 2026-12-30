@@ -102,7 +102,18 @@ html{scroll-padding-top:var(--header-h)}
 .venture-card:hover .venture-arrow,.venture-card:focus-visible .venture-arrow{transform:translate(5px,-5px)}
 .venture-card:focus-visible{outline:3px solid var(--ink);outline-offset:5px;transform:translateY(-8px)}
 /* Tags wrap whole, clear of the text above and the arrow in the corner */
-.venture-card.cyan{background:#a3e6ea}.venture-card .chips{flex-wrap:wrap;padding:24px 40px 0 0}.chips span{white-space:nowrap}
+.venture-list{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:800px){.venture-list{grid-template-columns:minmax(0,1fr)}}.venture-card.cyan{background:#a3e6ea}.venture-card .chips{flex-wrap:wrap;padding:24px 40px 0 0}.chips span{white-space:nowrap}
+/* A last card on its own row fills it; the badge sits in the middle; the arrow lines up with the tags and the card's right margin */
+.venture-card:last-child:nth-child(odd){grid-column:1/-1}
+.venture-meta>span:first-child,.venture-meta>span:last-child{flex:1 1 0}.venture-meta>span:last-child{text-align:right}
+.venture-arrow{right:31px;bottom:39px}@media(max-width:800px){.venture-arrow{right:21px;bottom:29px}}@media(max-width:520px){.venture-arrow{right:17px;bottom:25px}}
+
+/* Skills in two columns: the left pair starts on the page margin, the right pair ends on it, every box closed below */
+@media(min-width:521px) and (max-width:1100px){.capability-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.capability-grid article{border-bottom:1px solid rgba(0,0,0,.3)}.capability-grid article:nth-child(odd){padding-left:0;border-right:1px solid rgba(0,0,0,.3)}.capability-grid article:nth-child(even){padding-left:25px;padding-right:0;border-right:0}.capability-grid article:last-child{border-bottom:1px solid rgba(0,0,0,.3)}}
+/* The longest education card takes the full width, its list in two columns; the other two share the next row */
+@media(min-width:801px){.education-card:first-child{grid-column:1/-1;grid-row:auto;min-height:0}.education-card:first-child ul{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:58px}.education-card:not(:first-child){min-height:400px}}
+.about-copy p{margin:0 0 1.2em}
+@media(max-width:360px){.section-heading h2,.contact-new h2,.education-heading h3{font-size:13vw}}
 
 /* Detailed education */
 .education-heading{display:flex;justify-content:space-between;align-items:start;margin:120px 0 52px;padding-top:32px;border-top:1px solid #444}
