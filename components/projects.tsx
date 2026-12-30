@@ -55,6 +55,15 @@ const greenonProjects = [
     accent: "from-teal-500 to-cyan-500",
   },
   {
+    title: "HomeLAN",
+    role: "Founder",
+    description: "Your home internet, wherever you go. One tap on Android or Windows takes you online through your own home over WireGuard, even behind CGNAT. Home can be an OpenWrt router the app sets up for you, or a Windows PC, with M-PESA billing and family sharing built in.",
+    technologies: ["Flutter", "WireGuard", "OpenWrt", "Node.js", "PostgreSQL", "Next.js", "M-PESA"],
+    status: "live",
+    link: "https://homelan.greenon.online/",
+    accent: "from-emerald-400 to-green-600",
+  },
+  {
     title: "Universal Folder",
     role: "Founder",
     description: "A new way of thinking about compression and access: fold more, fetch less, and save locally.",
@@ -71,15 +80,6 @@ const greenonProjects = [
     status: "coming-soon",
     link: "https://songa.greenon.online/",
     accent: "from-orange-400 to-amber-500",
-  },
-  {
-    title: "HomeLAN",
-    role: "Founder",
-    description: "Your home internet, wherever you go. One tap connects a phone or laptop back through your own home connection over WireGuard, even behind CGNAT, with a relay, an OpenWrt router agent, and an app that sets the router up for you.",
-    technologies: ["Flutter", "WireGuard", "OpenWrt", "Node.js", "Next.js"],
-    status: "coming-soon",
-    link: "https://homelan.greenon.online/",
-    accent: "from-emerald-400 to-green-600",
   },
 ]
 
