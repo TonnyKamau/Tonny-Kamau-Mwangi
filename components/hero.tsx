@@ -178,9 +178,6 @@ export function Hero() {
                   { name: "Exora",            status: "Live",     color: "bg-teal-400"    },
                   { name: "Universal Folder", status: "Soon",     color: "bg-emerald-400" },
                   { name: "Songa",            status: "Soon",     color: "bg-green-400"   },
-                  { name: "Vanish",           status: "Building", color: "bg-yellow-500"  },
-                  { name: "Coin",             status: "Building", color: "bg-orange-500"  },
-                  { name: "Voice Capsule",    status: "Building", color: "bg-cyan-500"    },
                 ].map((p) => (
                   <div key={p.name} className="bg-white dark:bg-slate-800 px-3 py-2 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700 flex items-center gap-2">
                     <div className={`w-2 h-2 rounded-full shrink-0 ${p.color}`} />

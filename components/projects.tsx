@@ -81,31 +81,6 @@ const greenonProjects = [
     link: "https://homelan.greenon.online/",
     accent: "from-emerald-400 to-green-600",
   },
-  {
-    title: "Vanish",
-    role: "Founder",
-    description: "A file-deletion experience that turns cleanup into a physical, satisfying moment through expressive Rive animations, sound, and haptics.",
-    technologies: ["Flutter", "Supabase"],
-    status: "in-dev",
-    link: "http://vanish.greenon.online/",
-    accent: "from-yellow-400 to-lime-500",
-  },
-  {
-    title: "Coin",
-    role: "Founder",
-    description: "A simple savings app built around a living digital jar you can shake and tap to watch your money grow.",
-    technologies: ["Flutter", "Supabase"],
-    status: "in-dev",
-    accent: "from-orange-400 to-amber-500",
-  },
-  {
-    title: "Voice Capsule",
-    role: "Founder",
-    description: "A voice time-capsule app for recording messages, sealing them away, and reopening them in the future.",
-    technologies: ["Flutter", "Supabase"],
-    status: "in-dev",
-    accent: "from-cyan-400 to-blue-500",
-  },
 ]
 
 const completedProjects = [

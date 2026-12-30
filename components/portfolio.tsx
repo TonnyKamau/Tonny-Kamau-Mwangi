@@ -6,6 +6,7 @@ import {
   ArrowDownRight, ArrowUpRight, Github, Linkedin, Mail, MapPin,
   Menu, X, Smartphone, MonitorDown, ShieldCheck, Leaf, Code2
 } from "lucide-react"
+import { GameVideo } from "@/components/game-video"
 
 const ventures = [
   { n: "01", title: "KIT IFMS", role: "CTO", tag: "Live", tone: "lime", description: "An integrated financial management system helping businesses, Saccos, and cooperatives manage savings, lending, inventory, analytics, POS, and financial communication.", detail: ["Java", "Android", "Python", "Next.js", "Firebase", "Paystack", "MPESA", "Flutter"], href: "http://kit-ifms.com/" },
@@ -16,9 +17,12 @@ const ventures = [
   { n: "06", title: "Universal Folder", role: "Founder", tag: "Soon", tone: "violet", description: "A new way of thinking about compression and access: fold more, fetch less, and save locally.", detail: ["Flutter", "Supabase"], href: "https://universal-folder.greenon.online/" },
   { n: "07", title: "Songa", role: "Co-Founder", tag: "Soon", tone: "yellow", description: "A fair and affordable mobility platform focused on better experiences for both riders and drivers.", detail: ["Flutter", "Supabase"], href: "https://songa.greenon.online/" },
   { n: "08", title: "HomeLAN", role: "Founder", tag: "Soon", tone: "lime", description: "Your home internet, wherever you go. One tap connects a phone or laptop back through your own home connection over WireGuard, even behind CGNAT. The app sets the router up for you.", detail: ["Flutter", "WireGuard", "OpenWrt", "Node.js", "Next.js"], href: "https://homelan.greenon.online/" },
-  { n: "09", title: "Vanish", role: "Founder", tag: "Building", tone: "orange", description: "A file-deletion experience that turns cleanup into a physical, satisfying moment through expressive Rive animations, sound, and haptics.", detail: ["Flutter", "Supabase"], href: "http://vanish.greenon.online/" },
-  { n: "10", title: "Coin", role: "Founder", tag: "Building", tone: "blue", description: "A simple savings app built around a living digital jar you can shake and tap to watch your money grow.", detail: ["Flutter", "Supabase"], href: "" },
-  { n: "11", title: "Voice Capsule", role: "Founder", tag: "Building", tone: "mint", description: "A voice time-capsule app for recording messages, sealing them away, and reopening them in the future.", detail: ["Flutter", "Supabase"], href: "" },
+]
+
+const games = [
+  { title: "Siafu March", file: "siafu-march", href: "https://siafu.greenon.online/", description: "A puzzle shooter where safari ants march to your picnic. Players on the same Wi-Fi can race each other live.", detail: ["JavaScript", "Canvas", "Node.js", "WebSockets", "PostgreSQL"] },
+  { title: "Shanga", file: "shanga", href: "https://shanga.greenon.online/", description: "Turn rings of glass beads to fill a beaded collar inspired by East African beadwork, then challenge a friend with your own design.", detail: ["JavaScript", "Canvas", "Node.js", "PostgreSQL"] },
+  { title: "Crew of Me", file: "crew-of-me", href: "https://crew.greenon.online/", description: "A 3D time loop puzzle. You have ten seconds, then time rewinds and your past self helps you out of the room.", detail: ["Three.js", "WebGL", "Node.js", "PostgreSQL"] },
 ]
 
 const capabilities = [
@@ -83,11 +87,11 @@ const education = [
 
 export function Portfolio() {
   const [open, setOpen] = useState(false)
-  const nav = [["Work", "#work"], ["About", "#about"], ["Experience", "#experience"], ["Contact", "#contact"]]
+  const nav = [["Work", "#work"], ["Games", "#games"], ["About", "#about"], ["Experience", "#experience"], ["Contact", "#contact"]]
 
   useEffect(() => {
     const targets = document.querySelectorAll<HTMLElement>(
-      ".section-heading, .featured-project, .venture-card, .opensource > a, .about-statement, .capability-grid > article, .timeline > article, .education-heading, .education-card, .learning-grid > div, .contact-new > div, .contact-mail"
+      ".section-heading, .featured-project, .venture-card, .game-card, .opensource > a, .about-statement, .capability-grid > article, .timeline > article, .education-heading, .education-card, .learning-grid > div, .contact-new > div, .contact-mail"
     )
     targets.forEach((target) => target.classList.add("scroll-reveal"))
 
@@ -152,6 +156,20 @@ export function Portfolio() {
           ))}
         </div>
         <div className="opensource"><p>Open source / experiments</p>{[["Market Wizard","AI-powered market analysis and trading application.","https://github.com/TonnyKamau/market_wizard"],["Expense Tracker","Offline-first Flutter finance summaries with SQLite.","https://github.com/TonnyKamau/expense-tracker"],["COVID Control","Violation detection using machine learning and OpenCV.","https://github.com/TonnyKamau/covid-control-system"]].map(([t,d,h],i)=><a href={h} target="_blank" key={t}><span>0{i+1}</span><b>{t}</b><small>{d}</small><ArrowUpRight/></a>)}</div>
+      </section>
+
+      <section id="games" className="section-block games-section">
+        <div className="section-heading light"><p>Games / 2026</p><h2>Made to be<br/><em>played.</em></h2></div>
+        <div className="games-grid">
+          {games.map((g) => (
+            <article className="game-card" key={g.title}>
+              <GameVideo src={`/games/${g.file}.mp4`} poster={`/games/${g.file}.jpg`} label={`${g.title} being played`} />
+              <h3>{g.title}</h3><p>{g.description}</p>
+              <div className="chips">{g.detail.map(x => <span key={x}>{x}</span>)}</div>
+              <a href={g.href} target="_blank" rel="noopener noreferrer" aria-label={`Play ${g.title}`}>Play free <ArrowUpRight/></a>
+            </article>
+          ))}
+        </div>
       </section>
 
       <section id="about" className="section-block about-new">
