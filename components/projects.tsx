@@ -37,10 +37,10 @@ const greenonProjects = [
     accent: "from-emerald-500 to-teal-500",
   },
   {
-    title: "Kipepeo Business",
+    title: "Kipepeo Business OS",
     role: "Founder",
-    description: "A business operating system for African trade and service companies, connecting sales, stock, finance, payments, tax, and field operations.",
-    technologies: ["Flutter", "Supabase"],
+    description: "A business operating system for African shops, wholesalers, garages, pharmacies and contractors. It connects sales, stock, accounting, M-Pesa payments, eTIMS, payroll and field teams, and the Windows app keeps selling when the internet is down.",
+    technologies: ["Flutter", "Dart", "PostgreSQL", "Next.js", "M-PESA"],
     status: "live",
     link: "https://kipepeobusiness.greenon.online/",
     accent: "from-cyan-500 to-blue-500",
