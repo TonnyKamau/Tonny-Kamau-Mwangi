@@ -101,6 +101,8 @@ html{scroll-padding-top:var(--header-h)}
 .venture-arrow{position:absolute;right:30px;bottom:30px;color:inherit;transition:transform .3s cubic-bezier(.16,1,.3,1)}
 .venture-card:hover .venture-arrow,.venture-card:focus-visible .venture-arrow{transform:translate(5px,-5px)}
 .venture-card:focus-visible{outline:3px solid var(--ink);outline-offset:5px;transform:translateY(-8px)}
+/* Tags wrap whole, clear of the text above and the arrow in the corner */
+.venture-card.cyan{background:#a3e6ea}.venture-card .chips{flex-wrap:wrap;padding:24px 40px 0 0}.chips span{white-space:nowrap}
 
 /* Detailed education */
 .education-heading{display:flex;justify-content:space-between;align-items:start;margin:120px 0 52px;padding-top:32px;border-top:1px solid #444}
