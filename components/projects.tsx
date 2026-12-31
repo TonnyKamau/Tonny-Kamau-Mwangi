@@ -19,15 +19,6 @@ const greenonProjects = [
     accent: "from-green-500 to-emerald-500",
   },
   {
-    title: "Fixi",
-    role: "Co-Founder",
-    description: "A trusted local services marketplace connecting households and businesses with verified plumbers, electricians, cleaners, and handymen across Kenya.",
-    technologies: ["Flutter", "Supabase", "Next.js", "M-PESA"],
-    status: "coming-soon",
-    link: "https://fixi.greenon.online/",
-    accent: "from-cyan-500 to-sky-500",
-  },
-  {
     title: "KIT IFMS",
     role: "CTO",
     description: "An integrated financial management system helping businesses, Saccos, and cooperatives manage savings, lending, inventory, analytics, POS, and financial communication.",
@@ -53,6 +44,15 @@ const greenonProjects = [
     status: "live",
     link: "https://exora-focus.greenon.online/",
     accent: "from-teal-500 to-cyan-500",
+  },
+  {
+    title: "Fixi",
+    role: "Co-Founder",
+    description: "A trusted local services marketplace connecting households and businesses with verified plumbers, electricians, cleaners, and handymen across Kenya.",
+    technologies: ["Flutter", "Supabase", "Next.js", "M-PESA"],
+    status: "coming-soon",
+    link: "https://fixi.greenon.online/",
+    accent: "from-cyan-500 to-sky-500",
   },
   {
     title: "HomeLAN",
