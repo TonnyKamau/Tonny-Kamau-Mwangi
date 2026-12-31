@@ -23,7 +23,7 @@ const greenonProjects = [
     role: "Co-Founder",
     description: "A trusted local services marketplace connecting households and businesses with verified plumbers, electricians, cleaners, and handymen across Kenya.",
     technologies: ["Flutter", "Supabase", "Next.js", "M-PESA"],
-    status: "live",
+    status: "coming-soon",
     link: "https://fixi.greenon.online/",
     accent: "from-cyan-500 to-sky-500",
   },
