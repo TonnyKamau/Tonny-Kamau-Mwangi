@@ -59,7 +59,7 @@ const greenonProjects = [
     role: "Founder",
     description: "Your home internet, wherever you go. One tap on Android or Windows takes you online through your own home over WireGuard, even behind CGNAT. Home can be an OpenWrt router the app sets up for you, or a Windows PC, with M-PESA billing and family sharing built in.",
     technologies: ["Flutter", "WireGuard", "OpenWrt", "Node.js", "PostgreSQL", "Next.js", "M-PESA"],
-    status: "in-dev",
+    status: "coming-soon",
     link: "https://homelan.greenon.online/",
     accent: "from-emerald-400 to-green-600",
   },
